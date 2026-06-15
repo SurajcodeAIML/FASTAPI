@@ -17,6 +17,7 @@ __pycache__/
 
 # FastAPI environment variables (Never commit secrets!)
 .env
+
 .env.*
 
 # OS generated files
